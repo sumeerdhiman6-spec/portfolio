@@ -156,10 +156,10 @@ export default function Home() {
             'Motivated Computer Science student seeking an opportunity to apply technical skills and grow in a professional environment.'
         }}
         portrait={{
-          src: '/images/sumeer-portrait.jpg',
-          alt: 'Sumeer Dhiman standing outdoors in a white t-shirt and denim jeans',
-          width: 1072,
-          height: 1340
+          src: '/images/sumeer-hero.png',
+          alt: 'Sumeer Dhiman standing in front of a black Hyundai Creta',
+          width: 980,
+          height: 590
         }}
         books={PROJECTS_AS_BOOKS}
         bookCard={{

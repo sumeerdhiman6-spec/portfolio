@@ -137,12 +137,14 @@ html .ea-hero {
   --font-ea-mono: var(--font-ibm-plex-mono), "IBM Plex Mono", ui-monospace, "Courier New", monospace;
 }
 
-/* Editorial framing for non-transparent portrait photograph */
+/* Layout & sizing for wide transparent cutout hero image (Sumeer + Hyundai Creta, 980x590) */
 html .ea-portrait-photo {
-  object-fit: cover;
-  object-position: center 42%;
-  border-radius: 14px 14px 0 0;
-  box-shadow: 0 24px 60px -24px rgb(23 20 18 / 0.45);
+  top: auto;
+  bottom: 0;
+  left: 2cqw;
+  width: 96cqw;
+  height: auto;
+  max-width: none;
 }
 
 /* Scale first-name sizing for 6-letter "SUMEER" (wider than 5-letter "ELIAS") so it never overlaps the book card */
@@ -153,6 +155,18 @@ html .ea-name-first {
 @media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
   html .ea-name-first {
     font-size: calc(215 * var(--ea-u));
+  }
+
+  html .ea-portrait-photo {
+    top: auto;
+    bottom: 0;
+    left: calc(215 * var(--ea-u));
+    width: calc(630 * var(--ea-u));
+    height: auto;
+  }
+
+  html .ea-pad-inner {
+    padding-left: calc(240 * var(--ea-u));
   }
 }
 
