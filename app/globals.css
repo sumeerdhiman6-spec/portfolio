@@ -194,67 +194,92 @@ html .ea-ink-portrait {
   filter: none;
 }
 
-/* Scale first-name sizing for 6-letter "SUMEER" so it sits clean of the book card */
+/* Scale hero name smaller on mobile/tablet and comfortably balanced on desktop */
+html .ea-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+}
+
+html .ea-figure::after {
+  display: none;
+}
+
+html .ea-name {
+  gap: 0.08em;
+}
+
 html .ea-name-first {
-  font-size: 20.5cqw;
+  font-size: clamp(36px, 14cqw, 84px);
 }
 
-/* Mobile & tablet (<1024px): keep portrait strictly below the giant name so no letters are covered */
-@media (max-width: 1023px) {
-  html .ea-figure::after {
-    width: 72cqw;
-    height: 78cqw;
-    margin: 5cqw auto 0;
-    border: 1px solid rgb(244 241 236 / 0.08);
-  }
+html .ea-name-last {
+  font-size: clamp(30px, 11.6cqw, 70px);
+}
 
+/* Mobile & tablet portrait: full transparent cutout visible with zero clipping and no overlap */
+html .ea-portrait-photo {
+  position: relative;
+  top: auto;
+  right: auto;
+  bottom: auto;
+  left: auto;
+  align-self: center;
+  width: min(68cqw, 300px);
+  height: auto;
+  max-width: 100%;
+  max-height: 440px;
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+@media (min-width: 640px) {
   html .ea-portrait-photo {
-    top: auto;
-    bottom: 0;
-    left: 16cqw;
-    width: 68cqw;
-    height: 78cqw;
-    max-width: none;
-    object-fit: cover;
-    object-position: 45% top;
+    width: min(46cqw, 320px);
   }
 }
 
-@media (min-width: 640px) and (max-width: 1023px) {
-  html .ea-figure::after {
-    width: 52cqw;
-    height: 58cqw;
-  }
-
-  html .ea-portrait-photo {
-    left: 25cqw;
-    width: 50cqw;
-    height: 58cqw;
-  }
-}
-
-/* Desktop wide composition: portrait occupies open middle column clear of SUMEER, DHIMAN, intro, and letter */
+/* Desktop wide composition: portrait occupies open center-left space with object-fit: contain and zero overlap */
 @media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
+  html .ea-figure {
+    display: contents;
+  }
+
+  html .ea-name {
+    gap: 0;
+  }
+
   html .ea-name-first {
-    font-size: calc(215 * var(--ea-u));
+    font-size: calc(176 * var(--ea-u));
   }
 
   html .ea-name-last {
-    font-size: calc(170 * var(--ea-u));
+    top: calc(var(--ea-top) + 178 * var(--ea-u) - 0.136em);
+    font-size: calc(136 * var(--ea-u));
   }
 
   html .ea-portrait-photo {
-    top: calc(var(--ea-top) + 175 * var(--ea-u));
+    position: absolute;
+    top: calc(var(--ea-top) + 150 * var(--ea-u));
     bottom: 0;
-    left: calc(258 * var(--ea-u));
-    width: calc(304 * var(--ea-u));
-    height: calc(100% - var(--ea-top) - 175 * var(--ea-u));
+    left: calc(272 * var(--ea-u));
+    width: calc(355 * var(--ea-u));
+    height: calc(100% - var(--ea-top) - 150 * var(--ea-u));
     max-width: none;
-    object-fit: cover;
-    object-position: 45% top;
+    max-height: none;
+    object-fit: contain;
+    object-position: center bottom;
+  }
+
+  html .ea-pad {
+    top: calc(var(--ea-top) + 315 * var(--ea-u));
+    left: calc(680 * var(--ea-u));
+    width: calc(100% - 680 * var(--ea-u));
+    height: calc(100% - var(--ea-top) - 315 * var(--ea-u));
   }
 
   html .ea-pad-inner {
-    padding-left: calc(24 * var(--ea-u));
+    padding-left: calc(20 * var(--ea-u));
   }
 }
