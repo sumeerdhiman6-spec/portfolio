@@ -53,9 +53,9 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/images/sumeer-portrait.jpg",
-        width: 1072,
-        height: 1340,
+        url: "/images/sumee-profile-bw.png",
+        width: 680,
+        height: 1040,
         alt: "Sumeer Dhiman",
       },
     ],
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     title: "Sumeer Dhiman — Portfolio",
     description:
       "B.Tech Computer Science student, full-stack developer, and data analyst.",
-    images: ["/images/sumeer-portrait.jpg"],
+    images: ["/images/sumee-profile-bw.png"],
   },
 };
 
@@ -79,7 +79,7 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${figtree.variable} ${ibmPlexMono.variable} h-full scroll-smooth antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#f6f4f0] text-[#171412]">
+      <body className="min-h-full flex flex-col bg-[#0e0d0c] text-[#f4f1ec]">
         {children}
       </body>
     </html>

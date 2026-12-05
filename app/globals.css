@@ -49,72 +49,38 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --background: oklch(0.145 0.004 50);
+  --foreground: oklch(0.96 0.008 75);
+  --card: oklch(0.18 0.005 50);
+  --card-foreground: oklch(0.96 0.008 75);
+  --popover: oklch(0.18 0.005 50);
+  --popover-foreground: oklch(0.96 0.008 75);
+  --primary: oklch(0.96 0.008 75);
+  --primary-foreground: oklch(0.145 0.004 50);
+  --secondary: oklch(0.22 0.006 50);
+  --secondary-foreground: oklch(0.96 0.008 75);
+  --muted: oklch(0.22 0.006 50);
+  --muted-foreground: oklch(0.71 0.01 60);
+  --accent: oklch(0.65 0.22 30);
+  --accent-foreground: oklch(0.98 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.65 0.22 30);
   --chart-1: oklch(0.87 0 0);
   --chart-2: oklch(0.556 0 0);
   --chart-3: oklch(0.439 0 0);
   --chart-4: oklch(0.371 0 0);
   --chart-5: oklch(0.269 0 0);
   --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
-}
-
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+  --sidebar: oklch(0.18 0.005 50);
+  --sidebar-foreground: oklch(0.96 0.008 75);
+  --sidebar-primary: oklch(0.65 0.22 30);
+  --sidebar-primary-foreground: oklch(0.98 0 0);
+  --sidebar-accent: oklch(0.22 0.006 50);
+  --sidebar-accent-foreground: oklch(0.96 0.008 75);
+  --sidebar-border: oklch(1 0 0 / 12%);
+  --sidebar-ring: oklch(0.65 0.22 30);
 }
 
 @layer base {
@@ -129,47 +95,166 @@
   }
 }
 
-/* Bind Next.js Google Fonts into Elias hero component tokens */
+/* Bind Next.js Google Fonts and polished dark theme tokens into Elias hero */
 html [data-slot="elias"],
 html .ea-hero {
+  --color-ea-page: #0e0d0c;
+  --color-ea-accent: #ff4829;
+  --color-ea-ink: #f4f1ec;
+  --color-ea-muted: #a8a099;
+  --color-ea-paper: #191715;
+
   --font-ea-display: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-ea-sans: var(--font-figtree), "Figtree", ui-sans-serif, system-ui, sans-serif;
   --font-ea-mono: var(--font-ibm-plex-mono), "IBM Plex Mono", ui-monospace, "Courier New", monospace;
 }
 
-/* Layout & sizing for wide transparent cutout hero image (Sumeer + Hyundai Creta, 980x590) */
-html .ea-portrait-photo {
-  top: auto;
-  bottom: 0;
-  left: 2cqw;
-  width: 96cqw;
-  height: auto;
-  max-width: none;
+/* Opening splash stays near-black with high-contrast light/accent typography */
+html .ea-splash {
+  background-color: #090807;
 }
 
-/* Scale first-name sizing for 6-letter "SUMEER" (wider than 5-letter "ELIAS") so it never overlaps the book card */
+html .ea-splash .text-ea-page\/70 {
+  color: rgb(244 241 236 / 0.72);
+}
+
+html .ea-splash text[fill="var(--color-ea-page)"] {
+  fill: #f4f1ec;
+}
+
+html .ea-splash-name {
+  width: min(76vw, 110svh);
+}
+
+/* CTA button border and hover contrast on dark background */
+html .ea-cta {
+  border-color: rgb(244 241 236 / 0.34);
+  background-color: rgb(244 241 236 / 0.03);
+}
+
+html .ea-cta:not(:disabled):hover,
+html .ea-cta:focus-visible {
+  border-color: var(--color-ea-ink);
+  color: var(--color-ea-page);
+}
+
+/* Book frame & inside spread contrast in dark theme */
+html .ea-book-frame {
+  border: 1px solid rgb(244 241 236 / 0.1);
+}
+
+html .ea-book-shadow {
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.65), transparent);
+}
+
+html .ea-book-inside-title {
+  color: #171412;
+}
+
+html .ea-book-folio {
+  color: #6b6561;
+}
+
+/* Dark editorial sheet & envelope for TomorrowLetter */
+html .ea-letter-sheet {
+  background: #171513;
+  border: 1px solid rgb(244 241 236 / 0.12);
+  box-shadow: 0 22px 48px -18px rgb(0 0 0 / 0.78);
+}
+
+html .ea-envelope {
+  background: #221f1c;
+  border: 1px solid rgb(244 241 236 / 0.12);
+  box-shadow:
+    0 22px 40px -22px rgb(0 0 0 / 0.75),
+    0 2px 6px -2px rgb(0 0 0 / 0.35);
+}
+
+html .ea-envelope-letter {
+  background:
+    repeating-linear-gradient(to bottom, transparent 0 9cqw, rgb(244 241 236 / 0.2) 9cqw 9.6cqw) 12% 22% / 62% 40%
+      no-repeat,
+    #171513;
+}
+
+html .ea-envelope-side {
+  background: #282421;
+}
+
+html .ea-envelope-bottom {
+  background: #2f2b27;
+}
+
+html .ea-envelope-flap-shape {
+  background: linear-gradient(to bottom, #1e1b18, #25221e);
+}
+
+/* Keep the black-and-white portrait strictly neutral with zero color/duotone filters */
+html .ea-ink-portrait {
+  filter: none;
+}
+
+/* Scale first-name sizing for 6-letter "SUMEER" so it sits clean of the book card */
 html .ea-name-first {
   font-size: 20.5cqw;
 }
 
-@media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
-  html .ea-name-first {
-    font-size: calc(215 * var(--ea-u));
+/* Mobile & tablet (<1024px): keep portrait strictly below the giant name so no letters are covered */
+@media (max-width: 1023px) {
+  html .ea-figure::after {
+    width: 72cqw;
+    height: 78cqw;
+    margin: 5cqw auto 0;
+    border: 1px solid rgb(244 241 236 / 0.08);
   }
 
   html .ea-portrait-photo {
     top: auto;
     bottom: 0;
-    left: calc(215 * var(--ea-u));
-    width: calc(630 * var(--ea-u));
-    height: auto;
-  }
-
-  html .ea-pad-inner {
-    padding-left: calc(240 * var(--ea-u));
+    left: 16cqw;
+    width: 68cqw;
+    height: 78cqw;
+    max-width: none;
+    object-fit: cover;
+    object-position: 45% top;
   }
 }
 
-html .ea-splash-name {
-  width: min(76vw, 110svh);
+@media (min-width: 640px) and (max-width: 1023px) {
+  html .ea-figure::after {
+    width: 52cqw;
+    height: 58cqw;
+  }
+
+  html .ea-portrait-photo {
+    left: 25cqw;
+    width: 50cqw;
+    height: 58cqw;
+  }
+}
+
+/* Desktop wide composition: portrait occupies open middle column clear of SUMEER, DHIMAN, intro, and letter */
+@media (min-width: 1024px) and (min-aspect-ratio: 5/4) {
+  html .ea-name-first {
+    font-size: calc(215 * var(--ea-u));
+  }
+
+  html .ea-name-last {
+    font-size: calc(170 * var(--ea-u));
+  }
+
+  html .ea-portrait-photo {
+    top: calc(var(--ea-top) + 175 * var(--ea-u));
+    bottom: 0;
+    left: calc(258 * var(--ea-u));
+    width: calc(304 * var(--ea-u));
+    height: calc(100% - var(--ea-top) - 175 * var(--ea-u));
+    max-width: none;
+    object-fit: cover;
+    object-position: 45% top;
+  }
+
+  html .ea-pad-inner {
+    padding-left: calc(24 * var(--ea-u));
+  }
 }
